@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="24.0" y="28.0" font-size="18" text-anchor="start" font-weight="700" fill="#1a1a1a">Measured latencies: baseline pipeline vs skydive-peek</text>
+<text x="24.0" y="48.0" font-size="12" text-anchor="start" font-weight="normal" fill="#555">Same Mac, same tasks. Lower is better.</text>
+<rect x="700" y="20" width="12" height="12" fill="#c8c8c8"/><text x="716.0" y="30.0" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a">before</text>
+<rect x="780" y="20" width="12" height="12" fill="#4C78A8"/><text x="796.0" y="30.0" font-size="11" text-anchor="start" font-weight="normal" fill="#1a1a1a">skydive-peek</text>
+<text x="24.0" y="90.0" font-size="12" text-anchor="start" font-weight="600" fill="#1a1a1a">screenshot (p50)</text>
+<text x="24.0" y="106.0" font-size="10" text-anchor="start" font-weight="normal" fill="#777">SCStream frame cache</text>
+<rect x="420" y="76" width="8.5" height="14" fill="#c8c8c8" rx="2"/>
+<text x="434.5" y="88.0" font-size="10" text-anchor="start" font-weight="normal" fill="#666">35</text>
+<rect x="420" y="94" width="1.0" height="14" fill="#4C78A8" rx="2"/>
+<text x="427.0" y="106.0" font-size="10" text-anchor="start" font-weight="700" fill="#1a1a1a">4</text>
+<text x="24.0" y="152.0" font-size="12" text-anchor="start" font-weight="600" fill="#1a1a1a">click synthesis (p50)</text>
+<text x="24.0" y="168.0" font-size="10" text-anchor="start" font-weight="normal" fill="#777">CGEvent vs osascript (462–496)</text>
+<rect x="420" y="138" width="119.0" height="14" fill="#c8c8c8" rx="2"/>
+<text x="545.0" y="150.0" font-size="10" text-anchor="start" font-weight="normal" fill="#666">494</text>
+<rect x="420" y="156" width="21.9" height="14" fill="#4C78A8" rx="2"/>
+<text x="447.9" y="168.0" font-size="10" text-anchor="start" font-weight="700" fill="#1a1a1a">91</text>
+<text x="24.0" y="214.0" font-size="12" text-anchor="start" font-weight="600" fill="#1a1a1a">AX-first target (live TextEdit)</text>
+<text x="24.0" y="230.0" font-size="10" text-anchor="start" font-weight="normal" fill="#777">AX-first vs OCR-only</text>
+<rect x="420" y="200" width="139.7" height="14" fill="#c8c8c8" rx="2"/>
+<text x="565.7" y="212.0" font-size="10" text-anchor="start" font-weight="normal" fill="#666">580</text>
+<rect x="420" y="218" width="84.6" height="14" fill="#4C78A8" rx="2"/>
+<text x="510.6" y="230.0" font-size="10" text-anchor="start" font-weight="700" fill="#1a1a1a">351</text>
+<text x="24.0" y="276.0" font-size="12" text-anchor="start" font-weight="600" fill="#1a1a1a">OCR over a 10-step live session (sum)</text>
+<text x="24.0" y="292.0" font-size="10" text-anchor="start" font-weight="normal" fill="#777">incremental region OCR (−84%)</text>
+<rect x="420" y="262" width="522.7" height="14" fill="#c8c8c8" rx="2"/>
+<text x="948.7" y="274.0" font-size="10" text-anchor="start" font-weight="normal" fill="#666">2170</text>
+<rect x="420" y="280" width="85.5" height="14" fill="#4C78A8" rx="2"/>
+<text x="511.5" y="292.0" font-size="10" text-anchor="start" font-weight="700" fill="#1a1a1a">355</text>
+<text x="24.0" y="338.0" font-size="11" text-anchor="start" font-weight="normal" fill="#555">voice → action (new): 565 ms from end-of-speech to executed action (Silero VAD + SenseVoice + session.step).</text>
+<text x="24.0" y="404.0" font-size="10" text-anchor="start" font-weight="normal" fill="#888">Sources: pipeline/WIRE_REPORT.md, pipeline/ACCEL_REPORT.md, perception_daemon/SCK_INTEGRATION_REPORT.md.</text>
+</svg>

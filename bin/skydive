@@ -1,0 +1,5 @@
+#!/bin/sh
+# Wrapper: run the skydive_pipeline CLI with the project venv.
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+export PYTHONPATH="$DIR/src${PYTHONPATH:+:$PYTHONPATH}"
+exec "$DIR/.venv/bin/python" -m skydive_pipeline.cli "$@"
