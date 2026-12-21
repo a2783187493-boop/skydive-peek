@@ -1,5 +1,7 @@
 # skydive-peek — a macOS-native perception & latency layer for GUI agents
 
+![platform](https://img.shields.io/badge/platform-macOS-lightgrey) ![python](https://img.shields.io/badge/python-3.11%2B-blue) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A small, dependency-light macOS toolkit that makes a local GUI-agent loop feel like
 OpenAI **Skydive** (streaming, sub-100 ms reactions): a resident capture->OCR perception
 daemon, an AX-first + OCR fallback element finder, `wait_change` / incremental region OCR,
