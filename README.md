@@ -123,3 +123,9 @@ python3 perception/sck_bench.py                           # SCStream frame-cache
 ## License
 
 MIT — see `LICENSE`.
+
+## Companion
+
+- **[skydive-grounder](https://github.com/a2783187493-boop/skydive-grounder)** — the grounder side:
+  a 2B open-weight GUI grounding recipe (UI-Venus-1.5-2B → 67.68% ScreenSpot-Pro full,
+  93.95% ScreenSpot-v2 full) plus a 0.8B Solfan recipe (61.23% ScreenSpot-Pro full).
