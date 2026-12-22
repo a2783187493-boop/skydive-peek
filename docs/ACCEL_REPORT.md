@@ -2,7 +2,7 @@
 
 日期：2026-12-20 19:10–20:10 CST · 机器：Mac Studio M1 Max 32 GB · macOS 27.3 · 2560×1440 @1x（逻辑点）
 权限前提（本次已拿到）：`AXIsProcessTrusted()=true`、`CGPreflightPostEventAccess()=true`、Screen Recording=true。
-工作目录：`/Users/<user>/claude-code/scratch/pipeline`
+工作目录：`~/claude-code/scratch/pipeline`
 所有改动前备份：同目录 `*.bak_tcc`（含 `results/bench_results.json.bak_tcc`、`results/telemetry_*.jsonl.bak_tcc`）。
 
 > 注意：本机桌面同时被其他 agent / 用户使用（期间 frontmost 在 Claude / Chrome / 系统设置 间切换）。

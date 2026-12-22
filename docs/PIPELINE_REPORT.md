@@ -3,7 +3,7 @@
 Host: Mac Studio M1 Max 32 GB, macOS 27.3, display 2560×1440 @1x. Date: 2026-12-20 (01:25–02:10 CST).
 Local model: Qwen4-35B-A3B on Splash M1 `127.0.0.1:8080` (text-only, 384K ctx, OpenAI + Anthropic compatible).
 Grounders: Solfan 0.8B `:8790`, UI-Venus-1.5-2B `:8791` on `lan5070a` (<lan-ip>).
-Code: `/Users/<user>/claude-code/scratch/pipeline/` (README, `src/skydive_pipeline/`, `bin/skydive`, `native/`, `tests/`, `results/`).
+Code: `~/claude-code/scratch/pipeline/` (README, `src/skydive_pipeline/`, `bin/skydive`, `native/`, `tests/`, `results/`).
 
 ---
 
@@ -170,7 +170,7 @@ Prompt tokens grow 298 → 17 393 over the qwen session (history is append-only)
 
 ## 7. Throw-away vs reusable (per coordinator steer: MiniSkydive reference only)
 
-Nothing was ported from MiniSkydive; the prototype was only read for design ideas (append-only KV prefix, fast/deep split, action alias table pattern). Survey: `/Users/<user>/claude-code/scratch/opensource_survey/REPORT.md` (recommends **freefall** skeleton + agent-desktop/cua-driver AX execution; MiniSkydive reference only). This pipeline is organized so its layers can be swapped independently:
+Nothing was ported from MiniSkydive; the prototype was only read for design ideas (append-only KV prefix, fast/deep split, action alias table pattern). Survey: `~/claude-code/scratch/opensource_survey/REPORT.md` (recommends **freefall** skeleton + agent-desktop/cua-driver AX execution; MiniSkydive reference only). This pipeline is organized so its layers can be swapped independently:
 
 | Piece | Verdict | Why |
 |---|---|---|
